@@ -1,0 +1,27 @@
+# POST  http://localhost:8000/api/users
+# Content-Type: application/json
+
+# {
+#     "name": "Test Seller",
+#     "email": "seller@test.com",
+#     "password": "1234",
+#     "role": "seller"
+# }
+
+# POST  http://localhost:8000/api/users
+# Content-Type: application/json
+
+# {
+#     "name": "Test Buyer",
+#     "email": "buyer@test.com",
+#     "password": "1234",
+#     "role": "buyer"
+# }
+
+POST http://localhost:8000/api/users/login
+Content-Type: application/json
+
+{
+    "email": "seller@test.com",
+    "password": "1234"
+}
